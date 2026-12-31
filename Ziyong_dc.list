@@ -20,9 +20,11 @@ DOMAIN-KEYWORD,btschool
 DOMAIN-SUFFIX,yyugg.com
 DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,ipv6ready.me
+DOMAIN-SUFFIX,snssdk.com
+# 看球player
 DOMAIN-KEYWORD,sportsteam
 DOMAIN-KEYWORD,yumixiu
 DOMAIN-KEYWORD,songzenet
 DOMAIN-KEYWORD,qdpengsen
 DOMAIN-KEYWORD,88player
-DOMAIN-SUFFIX,snssdk.com
+DOMAIN-KEYWORD,plyr
